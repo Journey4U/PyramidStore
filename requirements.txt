@@ -1,0 +1,5 @@
+# 本地测试依赖（MuseTV 壳内 Python 3.10 自带这些库，手机上不用装）
+requests
+lxml
+pyquery
+pycryptodome
